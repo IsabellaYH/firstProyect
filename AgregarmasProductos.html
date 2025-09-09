@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="eS">
+    <head>
+        <meta charset="UTF-8">
+        <title>IYMAKEUP</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons|Roboto" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <script defe src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+        <link rel="stylesheet" href="css/estilos.css">
+    </head>
+    <body>
+        <div>
+            <div id="Carga de productos" class="row center">  
+                <input type="text" id="descripcion" placeholder="Descripción del Producto">
+                <br>
+                <br>
+                <input type="number" id="PRECIO" placeholder="PRECIO">
+                <br>
+                <br>
+                <button class="btn black yellow-text darken-4 waves-effect waves-light" id="Agregar">Agregar</button>
+            </div>
+            <div id="listadoProductos" class="row center"> <!-- style="display: none;" -->
+                <table class="highlight">
+                    <thead class="black white-text">
+                        <tr>
+                            <th>ProductoId</th>
+                            <th>DESCRIPCION</th>
+                            <th class="right">PRECIO</th>
+                            <th class="center">ELIMINAR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+        
+                    </tbody>
+                </table>
+            </div>
+                <div class="center">
+                    <a href="index.html"><button class="btn black yellow-text waves-effect waves-white">Volver</button></a>
+                    <br>
+                    </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>IYMAKEUP</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons|Roboto" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <script defer src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script defer src="js/logica.js"></script>
+    <script src="js/Tienda.js"></script>
+    <style>
+        a:link, a:visited {
+          background-color: rgb(52, 54, 31);
+          color: white;
+          border: 2px groove goldenrod;
+          padding: 5px 10px;
+          text-align: center;
+          text-decoration: none;
+          display: inline-block;
+        }
+        
+        a:hover, a:active {
+        background: goldenrod;
+       color:black
+        }
+        </style>
+</head>
+<body>
+    <h1> IYMAKEUP</h1>
+    <p class="outset">
+        <i class="far fa-heart"></i> Bienvenido a el sitio web donde podras encontrar productos y servicios relacionados con la belleza.</p>
+    
+<a href="detalle.html">Productos</a>   <a href="servicios.html">Servicios</a>
+<br>
+<br>
+<div class="center black white-text div-header z-depth-3">
+  <h2 style="display: none;">Productos más vendidos</h2>
+  <h5>Con la compra de 3 Productos adquieres un descuento del 10% y con la compra de 5 productos obtienes un 15% de descuento en tu compra</h5>
+</div>
+  <div class="row white div-header">
+      <div class="col left">
+          <span id="ProductosEnCarrito">PRODUCTOS EN EL CARRITO: 0</span>
+      </div>
+      <div class="col right">
+          <button class="btn-floating black -text z-depth-5 waves-effect waves-light" id="btnVerCarrito", onclick="armoCheckOut()"><i class="material-icons" alt="Ver carrito">shopping_cart</i></a>
+      </div>
+  </div>
+<p>Compra y probá los productos que están en nuestra tienda. Agregá al carrito aquellos que te interesan y mirá los fabulosos descuentos que obtendrás.</p>
+<div id="raton" class="center">
+  <br>
+  <br>
+</div>
+<div id="ofertaDeProductos" class="center div-courses" width="10%">
+  <h5>Productos más relevantes</h5>
+  <br>
+  <table class="highlight">
+      <thead class="grey white-text">
+          <tr>
+              <th>PRODUCTO</th>
+              <th>DESCRIPCIÓN</th>
+              <th>IMPORTE</th>
+              <th>AGREGAR</th>
+          </tr>
+      </thead>
+      <tbody id="grillaDeProductos" class="white">
+        <tr>
+            <td><img src="css/Skincare.jpg" width="30%">  Gel de limpieza</td>
+            <td>El gel de limpieza facial es un elemento ideal para el beneficio de tu cutis, ya que regula la producción de sebo gracias a sus activos limpiadores y elimina todo tipo de imperfecciones cutáneas.</td>
+            <td>$ 1500</td>  
+            <td><a href="detalleGel.html"><button class="btn blue white-text waves-effect waves-black" onclick="">Ver</button></a>
+                <td><button class="btn yellow black-text waves-effect waves-black" onclick=""><i class='material-icons'>add_shopping_cart</i></button></td>
+        </tr>
+        <tr>
+            <td><img src="css/polvosuelto.jpg" width="30%"> Polvo suelto</td>
+            <td>Si tu piel es muy grasa, te recomendamos polvos sueltos, ya que; son absorbentes y anulan el brillo de la misma. Si tienes la piel muy normal, te recomendamos los polvos compactos, ya que poseen ingredientes que ayudan a la humectación de la piel.</td>
+            <td>$ 1250</td>
+            <td><a href="detallePolvo.html" target="_blank"><button class="btn blue white-text waves-effect waves-black" onclick="">Ver</button></a>   
+            <td><button class="btn yellow black-text waves-effect waves-black" onclick=""><i class='material-icons'>add_shopping_cart</i></button></td>    
+        </tr>
+        <tr>
+            <td><img src="css/bases-y-correctores-1.jpg" width="30%"> Corrector</td>
+            <td>El corrector Infalible de LOreal  es uno de los productos mejor valorados de la marca. Además de tener una excelente relación calidad-precio, este corrector es capaz de difuminar manchas, imperfecciones y ojeras ofreciendo un resultado natural.</td>
+            <td>$ 1400</td>  
+            <td><a href="detalleCorrector.html" target="_blank"><button class="btn blue white-text waves-effect waves-black" onclick="">Ver</button></a>   
+            <td><button class="btn yellow black-text waves-effect waves-black" onclick=""><i class='material-icons'>add_shopping_cart</i></button></td>    
+        </tr>
+        <tr>
+            <td><img src="css/labiales.jpg" width="30%"> Labial</td>
+            <td>El lápiz labial Rimmel Lasting Finish Extreme brinda colores impactantes que te harán enloquecer! Barra de labios de larga duración, hasta 8 horas. Color intenso y duradero ¡Y un 50% más de intensidad en el color! Textura suave y cremosa, para un confort extremo para todo el día. Tono 840 Mulberry.</td>
+            <td>$ 800</td>
+            <td><a href="detalleLabial.html" target="_blank"><button class="btn blue white-text waves-effect waves-black" onclick="">Ver</button></a>
+            <td><button class="btn yellow black-text waves-effect waves-black"><i class='material-icons'>add_shopping_cart</i></button></td>    
+        </tr>
+      </tbody>
+  </table>
+<br>
+</div>
+<br>
+<br>
+<div id="checkOut" class="center div-cart hide" width="50%" background-color="grey">
+  <h5>CARRITO DE COMPRAS <span><i class="material-icons">shopping_cart</i></span></h5>
+  <br>
+  <table class="responsive-table" width="80%" color="grey">
+        <thead class="grey white-text">
+            <tbody id="grillaDeProductos" class="white">
+            <tr>
+                <th>DETALLE DE SU COMPRA</th>
+                <th class="right">IMPORTE</th>
+            </tr>
+        </thead>
+          </tr>
+      </thead>
+      <tbody id="grillaDetalleCheckOut" class="center div-courses" width="80%">
+              <th>SUBTOTAL</th>
+              <th class="right">$ 2750</th>
+          </tr>
+          <tr>
+              <th>DESCUENTO</th>
+              <th class="right">$ 5500</th>
+          </tr>
+          <tr class="blue lighten-4">
+              <th>TOTAL</th>
+              <th class="right">$ 2200</th>
+          </tr>
+      </tbody>
+  </table>
+  <br>
+  <div class="row center div-cart">
+    <div>
+        <div class="col right"><button id="btnAgregarProducto" onclick= "agregarProducto()" class="btn black white-text waves-effect waves-light">Agregar 2 Más</button></div>
+      <div class="col left"><button class="btn blue white-text waves-effect waves-light" id="btnVolver" >volver a Productos</button></div>
+      <div class="col right"><button id="btnBorrarCarrito" onclick="BorrarCarrito" class="btn green white-text waves-effect waves-light">Eliminar los productos</button></div>
+  </div>
+  <br>
+  <script src="https://www.mercadopago.com.ar/integrations/v1/web-payment-checkout.js"
+data-preference-id="388831078-1ed6247c-7fe2-40e6-a07b-7ad354e9045a" data-source="button">
+</script>
+  <br>
+</div>
+</body>
+</html>
